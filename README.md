@@ -25,8 +25,10 @@
 - Bounding box visualization with tuned parameters to reduce false positives
 - Optimized frame processing using NumPy for smooth real-time performance
 
-## 📊 GitHub Stats
-![Dhanunjaya's GitHub Stats](https://github-readme-stats.vercel.app/api?username=chintha-dhanunjaya&show_icons=true&theme=tokyonight)
+## 🌱 Currently
+- 📖 Strengthening Python & OpenCV skills
+- 🔨 Building more projects to grow this GitHub profile
+- 🎯 Actively looking for Python Developer opportunities in Bangalore
 
 ## 🔗 Connect With Me
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/chintha-dhanunjaya/)
